@@ -1,0 +1,13 @@
+readfile-asynchronous
+readfilesync-synchronous(not use callback function use try catch)
+
+url utilities
+event-allows creation of custom
+
+local modules-modules that create own
+use moduleexports to expose data/function.
+
+A third-party module is a package created by someone outside of Node.js core that you install separately and use in your project to add extra functionality.
+Third-party modules are external packages installed via npm to extend Node.js functionality.
+
+
